@@ -94,6 +94,13 @@ pub mod constants;
 // External (and internal) traits.
 pub mod traits;
 
+// Lizard encoding extensions used by libsignal's zkgroup. Adds 4 methods
+// to RistrettoPoint: lizard_encode<H>, lizard_decode<H>,
+// from_uniform_bytes_single_elligator, decode_253_bits. Ported verbatim
+// from signalapp/curve25519-dalek (signal-curve25519-4.1.3 tag); patches
+// are additive vs upstream — no API changes to existing types.
+pub mod lizard;
+
 //------------------------------------------------------------------------
 // curve25519-dalek internal modules
 //------------------------------------------------------------------------
